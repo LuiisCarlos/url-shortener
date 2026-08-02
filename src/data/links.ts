@@ -10,22 +10,28 @@ export interface LinkEntry {
 }
 
 export const links: LinkEntry[] = [
-    {
-    slug: 'portfolio',
-    url: 'https://luisworks.dev',
-    title: 'Portfolio',
-    description: 'My personal website and portfolio',
+  {
+    slug: "portfolio",
+    url: "https://luisworks.dev",
+    title: "Portfolio",
+    description: "My personal website and portfolio",
   },
   {
-    slug: 'github',
-    url: 'https://github.com/LuiisCarlos',
-    title: 'GitHub',
-    description: 'Open-source projects and code',
+    slug: "resume",
+    url: "https://luisworks.dev/cv-luis-carlos.pdf",
+    title: "Resume",
+    description: "My professional resume and CV",
   },
   {
-    slug: 'linkedin',
-    url: 'https://www.linkedin.com/in/luiiscarlos/',
-    title: 'LinkedIn',
-    description: 'Professional profile and work history',
+    slug: "github",
+    url: "https://github.com/LuiisCarlos",
+    title: "GitHub",
+    description: "Open-source projects and code",
   },
+  {
+    slug: "linkedin",
+    url: "https://www.linkedin.com/in/luiiscarlos/",
+    title: "LinkedIn",
+    description: "Professional profile and work history",
+  }
 ];
