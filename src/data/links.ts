@@ -11,7 +11,7 @@ export interface LinkEntry {
 
 export const links: LinkEntry[] = [
     {
-    slug: 'Portfolio',
+    slug: 'portfolio',
     url: 'https://luisworks.dev',
     title: 'Portfolio',
     description: 'My personal website and portfolio',

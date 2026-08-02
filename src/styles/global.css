@@ -1,6 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  /* Single accent color — swap this one value to retheme the whole site. */
-  --color-accent: oklch(71.7% 0.18 250);
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+  --color-muted: #a1a1aa;
+  --color-card: #18181b;
+  --color-border: #27272a;
+  --color-accent: #3b82f6;
 }
