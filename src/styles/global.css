@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  /* Single accent color — swap this one value to retheme the whole site. */
+  --color-accent: oklch(71.7% 0.18 250);
+}

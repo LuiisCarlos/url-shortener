@@ -1,17 +1,14 @@
 ---
-
+import Layout from '../layouts/Layout.astro';
+import LinkExplorer from '../components/LinkExplorer';
+import { links } from '../data/links';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <main class="mx-auto flex min-h-screen max-w-xl flex-col justify-center px-4 py-16">
+    <h1 class="mb-8 text-center text-2xl font-semibold tracking-tight text-slate-100">
+      links<span class="text-accent">.</span>luisworks<span class="text-accent">.</span>dev
+    </h1>
+    <LinkExplorer links={links} client:load />
+  </main>
+</Layout>
